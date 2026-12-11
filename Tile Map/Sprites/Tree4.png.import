@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bkdm15pwbbcsi"
-path="res://.godot/imported/grass.png-2fec0ef83ae01897f44cfccacf8d59ae.ctex"
+uid="uid://dgbe4v5cvrkhf"
+path="res://.godot/imported/Tree4.png-07cdc9b93b7a7b1b9bbbfe72d325dd2b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Tile Map/Sprites/grass.png"
-dest_files=["res://.godot/imported/grass.png-2fec0ef83ae01897f44cfccacf8d59ae.ctex"]
+source_file="res://Tile Map/Sprites/Tree4.png"
+dest_files=["res://.godot/imported/Tree4.png-07cdc9b93b7a7b1b9bbbfe72d325dd2b.ctex"]
 
 [params]
 
