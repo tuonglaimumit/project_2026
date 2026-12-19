@@ -17,7 +17,7 @@ config/icon="res://icon.svg"
 
 [display]
 
-window/size/viewport_width=896
+window/size/viewport_width=928
 window/size/viewport_height=608
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"

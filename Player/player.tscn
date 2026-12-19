@@ -7,6 +7,8 @@
 [ext_resource type="Script" uid="uid://dv8eywsrfnr71" path="res://Script/state_walk.gd" id="5_k53q1"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_go2vk"]
+radius = 12.0
+height = 44.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gwnis"]
 atlas = ExtResource("1_4ntmi")
@@ -745,9 +747,9 @@ animations = [{
 
 [node name="Player" type="CharacterBody2D" unique_id=651001371]
 position = Vector2(287, 237)
-collision_mask = 16
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1019968678]
+position = Vector2(2, 2)
 shape = SubResource("CapsuleShape2D_go2vk")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=350053571]
@@ -765,5 +767,3 @@ script = ExtResource("4_gwnis")
 
 [node name="Walk" type="Node" parent="StateMachine" unique_id=2125552112]
 script = ExtResource("5_k53q1")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1056001651]
