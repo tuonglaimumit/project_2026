@@ -1,14 +1,32 @@
 [gd_scene format=3 uid="uid://7usf2ekj71mu"]
 
 [ext_resource type="Texture2D" uid="uid://ch1y8b216cnx4" path="res://Sprites/Idle.png" id="1_4ntmi"]
+[ext_resource type="Texture2D" uid="uid://dxafggq3wrwip" path="res://Sprites/spear_attacks_2.0.png" id="1_vtle1"]
 [ext_resource type="Texture2D" uid="uid://duocvx32ch7xq" path="res://Sprites/walk.png" id="2_btcbx"]
 [ext_resource type="Script" uid="uid://dfj1c2a32jjl6" path="res://Script/state_machine.gd" id="3_btcbx"]
 [ext_resource type="Script" uid="uid://beri6wsjl48rb" path="res://Script/state_idle.gd" id="4_gwnis"]
 [ext_resource type="Script" uid="uid://dv8eywsrfnr71" path="res://Script/state_walk.gd" id="5_k53q1"]
+[ext_resource type="Script" uid="uid://c2orfunuse01u" path="res://Script/state_attack.gd" id="7_od3ui"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_go2vk"]
 radius = 12.0
 height = 44.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pfstq"]
+atlas = ExtResource("1_vtle1")
+region = Rect2(0, 0, 48, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tklvp"]
+atlas = ExtResource("1_vtle1")
+region = Rect2(48, 0, 48, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gv7t5"]
+atlas = ExtResource("1_vtle1")
+region = Rect2(96, 0, 48, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hhxpw"]
+atlas = ExtResource("1_vtle1")
+region = Rect2(144, 0, 48, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gwnis"]
 atlas = ExtResource("1_4ntmi")
@@ -398,6 +416,38 @@ region = Rect2(336, 256, 48, 64)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_pfstq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tklvp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gv7t5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hhxpw")
+}],
+"loop": 0,
+"name": &"attack_down",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"attack_left",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"attack_right",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"attack_up",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_gwnis")
 }, {
 "duration": 1.0,
@@ -755,9 +805,7 @@ shape = SubResource("CapsuleShape2D_go2vk")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=350053571]
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_b8g21")
-animation = &"idle_down"
-frame = 2
-frame_progress = 0.3651978
+animation = &"attack_down"
 
 [node name="StateMachine" type="Node" parent="." unique_id=1561113782]
 script = ExtResource("3_btcbx")
@@ -767,3 +815,7 @@ script = ExtResource("4_gwnis")
 
 [node name="Walk" type="Node" parent="StateMachine" unique_id=2125552112]
 script = ExtResource("5_k53q1")
+move_speed = null
+
+[node name="Attack" type="Node" parent="StateMachine" unique_id=1898833988]
+script = ExtResource("7_od3ui")
